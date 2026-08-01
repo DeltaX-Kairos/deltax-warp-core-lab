@@ -1,0 +1,7 @@
+{
+  "bubble_radius_m": 5.0,
+  "grid_points_per_axis": 17,
+  "sigma_per_m": 0.5,
+  "spatial_half_width_m": 12.0,
+  "velocity_c": 0.5
+}

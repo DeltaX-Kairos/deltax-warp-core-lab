@@ -1,0 +1,45 @@
+name: Research proposal
+description: Propose one bounded, falsifiable research question
+title: "[Research]: "
+labels: ["research-proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Speculative ideas are welcome when assumptions, evidence, rejection
+        criteria, and claim boundaries are explicit.
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question
+      description: State one question that can be tested or narrowed.
+    validations:
+      required: true
+  - type: textarea
+    id: model
+    attributes:
+      label: Equations, model, or references
+      description: Include units, coordinates, frame, and boundary conditions.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Required evidence
+      description: What outputs, comparisons, and provenance would be needed?
+    validations:
+      required: true
+  - type: textarea
+    id: reject
+    attributes:
+      label: Rejection criteria and stop condition
+      description: What result would reject the idea, and when should work stop?
+    validations:
+      required: true
+  - type: textarea
+    id: boundary
+    attributes:
+      label: Claim boundary
+      description: What would a successful result still not establish?
+    validations:
+      required: true

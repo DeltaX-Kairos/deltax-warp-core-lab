@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "candidate_id": "deltax-warp-core-lab-public-preview-2026-07-31",
+  "repository": "DeltaX-Kairos/deltax-warp-core-lab",
+  "visibility": "public",
+  "status": "prepared_not_published",
+  "content_inventory": {
+    "algorithm": "sha256",
+    "aggregate_rule": "SHA-256 of the lexicographically path-sorted shasum -a 256 output for every candidate file except PUBLIC_RELEASE_CANDIDATE.json",
+    "aggregate_sha256": "4e4cd5d20ed2fa05cbb8d11f0bc0f546317ca7f45400ad37749f7048561cdb61",
+    "file_count": 21
+  },
+  "included": [
+    "public documentation and contribution policy",
+    "dependency-free analytic Alcubierre diagnostic",
+    "bounded configuration and deterministic JSON output",
+    "unit tests and GitHub Actions workflow",
+    "research proposal and pull request templates"
+  ],
+  "excluded": [
+    "private governance and founder approval records",
+    "private provenance manifests and archived conversations",
+    "frozen internal experiment evidence",
+    "DeltaX authority corpus and internal implementation packets",
+    "third-party Warp Factory source code",
+    "credentials, personal data, deployment authority, and physical-control code"
+  ],
+  "claim_disposition": "analytic_reference_only_no_physical_or_dynamic_claim",
+  "license_status": "apache-2.0_owner_authorized",
+  "publication_requires": [
+    "authorized: owner selected Apache-2.0",
+    "authorized: stage exact candidate paths",
+    "authorized: commit as Initial public research preview",
+    "authorized: create public GitHub repository and push main"
+  ]
+}

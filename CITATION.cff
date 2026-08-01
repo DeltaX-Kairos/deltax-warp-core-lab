@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this research sandbox, cite the repository release you used."
+title: "DeltaX Warp Core Lab"
+type: software
+authors:
+  - family-names: "Noval"
+    given-names: "Dominick Francisco"
+repository-code: "https://github.com/DeltaX-Kairos/deltax-warp-core-lab"
+abstract: >-
+  A governed, reproducible sandbox for analytic general-relativity diagnostics
+  and bounded hypothesis exploration. It makes no physical warp or propulsion
+  claim.
+license: "Apache-2.0"
+version: "0.1.0-preview"
+date-released: "2026-07-31"
