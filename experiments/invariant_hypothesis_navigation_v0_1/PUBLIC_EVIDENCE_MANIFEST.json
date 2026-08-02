@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "manifest_id": "invariant-hypothesis-navigation-v0.1-public-evidence",
+  "publication_date": "2026-08-02",
+  "repository": "DeltaX-Kairos/deltax-warp-core-lab",
+  "evidence_label": "simulated_same_instrument_heldout_pilot",
+  "disposition": "deltax_competitive_no_edge",
+  "inventory_rule": "Each path is relative to this manifest directory; hashes and byte counts cover exact file bytes. The manifest does not inventory itself.",
+  "files": [
+    {
+      "path": "PROTOCOL.md",
+      "byte_count": 9351,
+      "sha256": "a9669284e4733d8ed232d76a603234fb619a8d5490a30b8af09838454363dcb1"
+    },
+    {
+      "path": "README.md",
+      "byte_count": 6313,
+      "sha256": "8bd12480f3b12bf636fd60587d1f375282e64da321ebc481338d67af0993bbc7"
+    },
+    {
+      "path": "RESULT_REPORT.md",
+      "byte_count": 4518,
+      "sha256": "84d9c66b1621bf6b5d7ce3d21fea521386cd4aa88a72720360d6d4ffd575f90b"
+    },
+    {
+      "path": "RESULT_SUMMARY.json",
+      "byte_count": 6606,
+      "sha256": "bbc61da2ac9068f62d425949ece2b9e446433fb4b95a2d7f7d93b40172b2d27b"
+    },
+    {
+      "path": "original_source/execute_once_v0_1.py",
+      "byte_count": 3768,
+      "sha256": "90bbf2db942aa94cfe386c9611c235589b907865d722c3bdcbbeec42e8366ea4"
+    },
+    {
+      "path": "original_source/hypothesis_navigation_v0_1.py",
+      "byte_count": 62345,
+      "sha256": "ff5b42c5051ca3f92356193e327a908cb0aa521f9492ac563c02094efe50f3b0"
+    },
+    {
+      "path": "original_source/test_hypothesis_navigation_v0_1.py",
+      "byte_count": 9620,
+      "sha256": "fac0d0e5795f42bdcd3f5d60380fb83acc987ca103d8bc651a59b781a4179d9c"
+    },
+    {
+      "path": "requirements-v0_1.txt",
+      "byte_count": 264,
+      "sha256": "95734d9e46a0618ac36eccf82e35f85296a6fd1de6b66ba7f49b92997f08c78f"
+    }
+  ],
+  "as_run_bindings": {
+    "case_manifest_sha256": "c817aa594c79e2f6695542a2095f8d565eb10833ef051b1814b6216c832dd787",
+    "warpax_commit": "c8f3f11206009f11c8067803781c14a672428749",
+    "embedded_result_sha256": "5841d455ad8603e6507fa99b0b523911f8307d556d9509c683f62f326aa84aa0",
+    "raw_local_result_file_sha256": "452d9b94b533dc8779466fafa6eadbc383e9d42b5375e37f67dad6c3b541b5de"
+  },
+  "public_export": {
+    "full_trace_included": false,
+    "machine_local_paths_included": false,
+    "private_governance_included": false,
+    "third_party_source_bundled": false,
+    "audit_source_portable_without_adaptation": false
+  },
+  "claim_boundary": "finite simulated equivalence-class pilot only; no DeltaX advantage, independent GR confirmation, time evolution, physical, propulsion, or hardware claim"
+}

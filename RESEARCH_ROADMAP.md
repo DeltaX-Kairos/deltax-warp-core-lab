@@ -41,7 +41,7 @@ tolerance on a predeclared grid hierarchy.
 
 ## R3 — Bounded hypothesis field
 
-Status: proposed.
+Status: first finite pilot completed; no DeltaX edge observed.
 
 - Represent metric, shape-function, coordinates, solver, and observer choices
   as explicit hypotheses.
@@ -51,14 +51,24 @@ Status: proposed.
 Exit condition: deterministic replay of a complete hypothesis-selection trace,
 including a safe no-transition outcome.
 
+Pilot v0.1 used invariant fixed-time diagnostics from a pinned public numerical
+library. Recurrent DeltaX scored 12/13, its no-consequence-memory ablation
+scored 6/13, and fixed Bayes scored 13/13. The result supports continuing the
+recurrent-memory question but does not establish an advantage. See
+[the public result](experiments/invariant_hypothesis_navigation_v0_1/).
+
 ## R4 — Dynamic software proxy
 
-Status: proposed and explicitly separate from GR time evolution.
+Status: proposed next test and explicitly separate from GR time evolution.
 
 - Declare a reduced-order temporal model as synthetic.
 - Freeze development and held-out cohorts before comparison.
 - Compare bounded recurrent selection with transparent baselines.
 - Report tail failures and noninferiority, not only mean improvement.
+- Use time-indexed multi-sensor evidence with declared clean, drift,
+  corruption/dropout, recovery, and genuine-regime-change phases.
+- Compare against forgetting Bayes, change-point/HMM filtering, and particle
+  filtering under the same observation and computation budget.
 
 Exit condition: a reproducible software-method result whose claim remains
 strictly inside the declared proxy.

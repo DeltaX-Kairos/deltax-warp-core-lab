@@ -17,14 +17,16 @@ scientific work is narrower: state assumptions explicitly, run bounded and
 reproducible calculations, preserve failed tests, and separate numerical
 outputs from physical conclusions.
 
-This first public release provides:
+This public preview now provides:
 
 - the standard Alcubierre top-hat shape function;
 - its analytic radial derivative;
 - an analytic Eulerian energy-density diagnostic on a Cartesian sample grid;
 - deterministic JSON summaries;
 - tests for symmetry, sign, finite output, and repeatability; and
-- a public roadmap for later independent numerical-verifier adapters.
+- a public roadmap for later independent numerical-verifier adapters; and
+- a sanitized result, protocol, and exact audit-source snapshot for the first
+  invariant hypothesis-navigation pilot.
 
 The diagnostic is intentionally small enough to inspect in one sitting. It is
 not a numerical-relativity solver and does not evolve a spacetime through time.
@@ -75,11 +77,23 @@ required stress-energy is physically realizable.
 | Analytic GR diagnostics | Included | Closed-form reference calculations |
 | Independent numerical verification | Proposed | Compare analytic results with a separate solver |
 | Dynamic reduced-order proxy | Proposed | Software-only control-method experiment |
-| Root-stage hypothesis navigation | Proposed | Bounded, typed comparison of model hypotheses |
+| Root-stage hypothesis navigation | Pilot included; no edge observed | Bounded, typed comparison of model hypotheses |
 | Physical experiment or actuation | Out of scope | No authority or capability is claimed |
 
 See [CLAIM_BOUNDARY.md](CLAIM_BOUNDARY.md) before interpreting results and
 [RESEARCH_ROADMAP.md](RESEARCH_ROADMAP.md) for contribution-sized questions.
+
+## Latest bounded experiment
+
+The [invariant hypothesis-navigation pilot](experiments/invariant_hypothesis_navigation_v0_1/)
+compared recurrent DeltaX with fixed, random, greedy, and active Bayesian
+policies under the same four-call simulated diagnostic budget.
+
+Recurrent DeltaX scored 12/13 and the true no-consequence-memory ablation
+scored 6/13, showing that recurrent state carried useful information. A cheap
+fixed Bayesian policy scored 13/13, so the frozen public disposition is
+`deltax_competitive_no_edge`. This is a finite, same-instrument numerical pilot,
+not a general performance or physics claim.
 
 ## How to participate
 
@@ -114,6 +128,8 @@ Copyright 2026 Dominick Francisco Noval. Released under the
 
 ## Project status
 
-Public preview candidate. The initial scientific disposition is:
+Public preview. Current scientific dispositions are:
 
 `analytic_reference_only_no_physical_or_dynamic_claim`
+
+`invariant_hypothesis_navigation_v0.1: deltax_competitive_no_edge`

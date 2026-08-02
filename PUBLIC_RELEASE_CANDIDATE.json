@@ -1,36 +1,38 @@
 {
   "schema_version": "1.0",
-  "candidate_id": "deltax-warp-core-lab-public-preview-2026-07-31",
+  "candidate_id": "deltax-warp-core-lab-public-preview-v0.2-2026-08-02",
   "repository": "DeltaX-Kairos/deltax-warp-core-lab",
   "visibility": "public",
-  "status": "prepared_not_published",
+  "status": "public_update_feature_branch_candidate",
   "content_inventory": {
     "algorithm": "sha256",
-    "aggregate_rule": "SHA-256 of the lexicographically path-sorted shasum -a 256 output for every candidate file except PUBLIC_RELEASE_CANDIDATE.json",
-    "aggregate_sha256": "4e4cd5d20ed2fa05cbb8d11f0bc0f546317ca7f45400ad37749f7048561cdb61",
-    "file_count": 21
+    "aggregate_rule": "SHA-256 of shasum -a 256 output for 30 lexicographically sorted repository-relative paths without a leading ./; PUBLIC_RELEASE_CANDIDATE.json is excluded",
+    "aggregate_sha256": "5b6dc334d6ff2147c63d2aee2f13ded717954e994d3ff4841ff246699833f367",
+    "file_count": 30
   },
   "included": [
     "public documentation and contribution policy",
     "dependency-free analytic Alcubierre diagnostic",
     "bounded configuration and deterministic JSON output",
     "unit tests and GitHub Actions workflow",
-    "research proposal and pull request templates"
+    "research proposal and pull request templates",
+    "sanitized invariant hypothesis-navigation v0.1 protocol and result summary",
+    "content-addressed as-run experiment source preserved as non-portable audit evidence"
   ],
   "excluded": [
     "private governance and founder approval records",
     "private provenance manifests and archived conversations",
-    "frozen internal experiment evidence",
+    "full raw experiment trace and machine-local freeze manifest",
     "DeltaX authority corpus and internal implementation packets",
-    "third-party Warp Factory source code",
+    "third-party Warp Factory and Warpax source code",
     "credentials, personal data, deployment authority, and physical-control code"
   ],
-  "claim_disposition": "analytic_reference_only_no_physical_or_dynamic_claim",
+  "claim_disposition": "analytic_reference_plus_simulated_hypothesis_pilot_no_deltax_edge_no_physical_or_dynamic_claim",
   "license_status": "apache-2.0_owner_authorized",
   "publication_requires": [
     "authorized: owner selected Apache-2.0",
-    "authorized: stage exact candidate paths",
-    "authorized: commit as Initial public research preview",
-    "authorized: create public GitHub repository and push main"
+    "authorized: curate, commit, and push this public experiment update",
+    "required before default-branch merge: both Python CI jobs pass",
+    "required before default-branch merge: review the sanitized evidence inventory"
   ]
 }

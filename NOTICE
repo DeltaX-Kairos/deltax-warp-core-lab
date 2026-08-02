@@ -3,3 +3,7 @@ Copyright 2026 Dominick Francisco Noval
 
 This product includes independently authored research software and
 documentation released under the Apache License, Version 2.0.
+
+The invariant hypothesis-navigation pilot used Warpax, independently authored
+by An T. Le and available under the MIT License. Warpax source is not bundled
+in this repository. See https://github.com/anindex/warpax.

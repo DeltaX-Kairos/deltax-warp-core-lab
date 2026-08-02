@@ -1,0 +1,5 @@
+# Observed top-level numerical environment for the v0.1 pilot.
+# Warpax resolves its additional declared dependencies from its pinned commit.
+jax[cpu]==0.10.2
+numpy==2.4.6
+warpax @ git+https://github.com/anindex/warpax.git@c8f3f11206009f11c8067803781c14a672428749

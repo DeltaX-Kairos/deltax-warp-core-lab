@@ -11,5 +11,5 @@ abstract: >-
   and bounded hypothesis exploration. It makes no physical warp or propulsion
   claim.
 license: "Apache-2.0"
-version: "0.1.0-preview"
-date-released: "2026-07-31"
+version: "0.2.0-preview"
+date-released: "2026-08-02"

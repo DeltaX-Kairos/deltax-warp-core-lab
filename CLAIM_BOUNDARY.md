@@ -31,6 +31,14 @@ only. It does not support claims of:
 The presence of a metric, a negative value in a calculation, a stable software
 trace, or a passing test does not raise that ceiling.
 
+## Current published software evidence
+
+The invariant hypothesis-navigation v0.1 result is a simulated,
+same-instrument held-out classification pilot. Its recurrence ablation is
+evidence about behavior inside that finite task only. The disposition
+`deltax_competitive_no_edge` does not establish a DeltaX advantage and does not
+raise the physical or time-evolution claim ceiling above.
+
 ## Required result note
 
 Any published result should include:
